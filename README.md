@@ -18,7 +18,7 @@ npm install
 - `node Query2.js` - Total number of favorites
 - `node Query3.js` - Distinct users
 - `node Query4.js` - Top 10 users by tweet count
-- `node Query5.js` - Tweet lookup structure by user **must have already run Query3 and created screen_names set**
+- `node Query5.js` - Tweet lookup structure by user.  ***must have already run Query3 and created screen_names set***
 
 ## Dependencies
 Node.js, MongoDB, Redis
