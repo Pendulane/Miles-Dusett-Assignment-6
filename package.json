@@ -1,0 +1,9 @@
+{
+  "name": "assignment6",
+  "version": "1.0.0",
+  "description": "Redis + MongoDB Queries for Assignment 6",
+  "dependencies": {
+    "mongodb": "^6.0.0",
+    "redis": "^4.6.0"
+  }
+}
